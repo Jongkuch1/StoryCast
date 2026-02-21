@@ -1,0 +1,270 @@
+@use 'colors' as *;
+@use 'typography' as *;
+@use 'spacing' as *;
+@use 'layout' as *;
+@use 'components';
+
+// Cascade Layers
+@layer reset, base, layout, components, utilities;
+
+// Reset Layer
+@layer reset {
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+
+    * {
+        margin: 0;
+    }
+
+    body {
+        line-height: $line-height-base;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    img, picture, video, canvas, svg {
+        display: block;
+        max-width: 100%;
+    }
+
+    input, button, textarea, select {
+        font: inherit;
+    }
+
+    p, h1, h2, h3, h4, h5, h6 {
+        overflow-wrap: break-word;
+    }
+}
+
+// Base Layer
+@layer base {
+    body {
+        font-family: $font-primary;
+        font-size: $font-size-base;
+        color: $color-text-primary;
+        background: $color-background;
+    }
+
+    h1, h2, h3, h4 {
+        font-weight: $font-weight-bold;
+        line-height: $line-height-tight;
+        margin-bottom: $space-md;
+    }
+
+    h1 {
+        font-size: $font-size-h1;
+    }
+
+    h2 {
+        font-size: $font-size-h2;
+    }
+
+    h3 {
+        font-size: $font-size-h3;
+    }
+
+    h4 {
+        font-size: $font-size-h4;
+    }
+
+    p {
+        margin-bottom: $space-md;
+    }
+
+    a {
+        color: $color-link;
+        text-decoration-skip-ink: auto;
+
+        &:hover {
+            color: $color-link-hover;
+        }
+
+        &:visited {
+            color: $color-link-visited;
+        }
+
+        &:focus-visible {
+            outline: 3px solid $color-focus-outline;
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+    }
+
+    ul, ol {
+        padding-left: $space-lg;
+        margin-bottom: $space-md;
+
+        li {
+            margin-bottom: $space-xs;
+        }
+    }
+
+    // Reduced motion support
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
+}
+
+// Layout Layer
+@layer layout {
+    .container {
+        max-width: $container-max-width;
+        margin: 0 auto;
+        padding: 0 $container-padding;
+    }
+
+    // Hero Section
+    .hero {
+        background: linear-gradient(135deg, $color-primary 0%, $color-primary-dark 100%);
+        color: $color-text-inverse;
+        padding: $space-3xl 0;
+        text-align: center;
+
+        h1 {
+            margin-bottom: $space-md;
+        }
+
+        &__description {
+            font-size: $font-size-lg;
+            max-width: 50rem;
+            margin: 0 auto;
+            line-height: $line-height-loose;
+        }
+    }
+
+    // Featured Stories Section
+    .featured-stories {
+        padding: $space-3xl 0;
+
+        h2 {
+            margin-bottom: $space-xl;
+            text-align: center;
+        }
+    }
+
+    // Story Page
+    .story {
+        padding: $space-xl 0;
+
+        &__header {
+            margin-bottom: $space-xl;
+        }
+
+        &__meta {
+            color: $color-text-secondary;
+            font-size: $font-size-sm;
+        }
+
+        &__media {
+            margin-bottom: $space-xl;
+
+            figure {
+                margin: 0;
+            }
+
+            figcaption {
+                margin-top: $space-sm;
+                color: $color-text-secondary;
+                font-size: $font-size-sm;
+                font-style: italic;
+            }
+        }
+
+        &__transcript {
+            margin-top: $space-xl;
+
+            h2 {
+                margin-bottom: $space-lg;
+            }
+        }
+    }
+
+    // Related Stories
+    .related-stories {
+        background: $color-surface;
+        padding: $space-xl 0;
+
+        h2 {
+            margin-bottom: $space-lg;
+        }
+    }
+
+    // About Page
+    .about {
+        &__section {
+            padding: $space-3xl 0;
+
+            &--alt {
+                background: $color-surface;
+            }
+
+            h2 {
+                margin-bottom: $space-xl;
+                color: $color-primary-dark;
+                position: relative;
+                padding-bottom: $space-sm;
+
+                &::after {
+                    content: '';
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    width: 3rem;
+                    height: 3px;
+                    background: $color-primary;
+                    border-radius: 2px;
+                }
+            }
+        }
+
+        &__note {
+            margin-top: $space-lg;
+            font-size: $font-size-sm;
+            color: $color-text-secondary;
+        }
+
+        address {
+            font-style: normal;
+        }
+    }
+
+    // About Hero
+    .about-hero {
+        background: linear-gradient(135deg, $color-secondary 0%, $color-secondary-dark 100%);
+        color: $color-text-inverse;
+        padding: $space-3xl 0;
+        text-align: center;
+
+        h1 {
+            color: $color-text-inverse;
+            margin-bottom: $space-sm;
+        }
+
+        &__tagline {
+            font-size: $font-size-lg;
+            max-width: 44rem;
+            margin: 0 auto;
+            line-height: $line-height-loose;
+            opacity: 0.9;
+        }
+    }
+}
+
+// Utilities Layer
+@layer utilities {
+    .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+}

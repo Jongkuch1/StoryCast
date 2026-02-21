@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About StoryCast - Accessibility & Mission</title>
+    <meta name="description" content="Learn about StoryCast's mission to make audio stories accessible to everyone">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    
+    <header class="site-header">
+        <div class="container">
+            <div class="site-header__brand">
+                <a href="index.html" class="logo">StoryCast</a>
+            </div>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul class="site-nav__list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="story/ocean-voice.html">Stories</a></li>
+                    <li><a href="about.html" aria-current="page">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="about-hero">
+            <div class="container">
+                <h1>About StoryCast</h1>
+                <p class="about-hero__tagline">Built for everyone. Accessible from the very first line of code.</p>
+            </div>
+        </section>
+
+        <article class="about">
+
+            <section class="about__section">
+                <div class="container">
+                    <h2>Our Mission</h2>
+                    <blockquote class="mission-quote">
+                        Compelling stories should be accessible to everyone, regardless of ability.
+                    </blockquote>
+                    <p>We create and curate audio and video stories with full accessibility features built in from the start&nbsp;&mdash; not added as an afterthought. Every story we publish includes professional transcripts, accurate captions, and is designed to work seamlessly with assistive technologies.</p>
+                    <p>We're committed to meeting and exceeding WCAG&nbsp;2.1 AA accessibility standards across every page and every piece of content we produce.</p>
+                </div>
+            </section>
+
+            <section class="about__section about__section--alt">
+                <div class="container">
+                    <h2>Accessibility Commitment</h2>
+                    <p>Accessibility isn't just a feature&nbsp;&mdash; it's fundamental to who we are. We design with diverse users in mind, including people who:</p>
+                    <ul class="commitment-list" role="list">
+                        <li class="commitment-list__item">
+                            <span class="commitment-list__icon" aria-hidden="true">&#10003;</span>
+                            Use screen readers or other assistive technologies
+                        </li>
+                        <li class="commitment-list__item">
+                            <span class="commitment-list__icon" aria-hidden="true">&#10003;</span>
+                            Navigate using keyboard only
+                        </li>
+                        <li class="commitment-list__item">
+                            <span class="commitment-list__icon" aria-hidden="true">&#10003;</span>
+                            Have visual, hearing, motor, or cognitive disabilities
+                        </li>
+                        <li class="commitment-list__item">
+                            <span class="commitment-list__icon" aria-hidden="true">&#10003;</span>
+                            Prefer reading transcripts over listening to audio
+                        </li>
+                        <li class="commitment-list__item">
+                            <span class="commitment-list__icon" aria-hidden="true">&#10003;</span>
+                            Use captions in noisy or quiet environments
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="about__section">
+                <div class="container">
+                    <h2>Accessibility Features</h2>
+                    <div class="feature-grid">
+
+                        <article class="feature-card">
+                            <h3 class="feature-card__heading">Content</h3>
+                            <ul role="list">
+                                <li>Full transcripts for all audio and video</li>
+                                <li>Synchronized captions for video stories</li>
+                                <li>Audio descriptions for visual content</li>
+                                <li>Descriptive alt text for all images</li>
+                                <li>Clear, plain language throughout</li>
+                            </ul>
+                        </article>
+
+                        <article class="feature-card">
+                            <h3 class="feature-card__heading">Technical</h3>
+                            <ul role="list">
+                                <li>Semantic HTML5 with proper landmarks</li>
+                                <li>Logical heading hierarchy (no skips)</li>
+                                <li>Full keyboard navigation support</li>
+                                <li>Visible focus indicators everywhere</li>
+                                <li>WCAG AA colour contrast (4.5:1 min)</li>
+                                <li>Skip links for efficient browsing</li>
+                                <li>Responsive on all screen sizes</li>
+                                <li>Respects reduced-motion preferences</li>
+                            </ul>
+                        </article>
+
+                        <article class="feature-card">
+                            <h3 class="feature-card__heading">Media Player</h3>
+                            <ul role="list">
+                                <li>Native HTML5 controls (fully accessible)</li>
+                                <li>Keyboard play, pause, and volume</li>
+                                <li>Captions enabled by default</li>
+                                <li>Downloadable media and transcripts</li>
+                                <li>Fallback content for older browsers</li>
+                            </ul>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="about__section about__section--alt">
+                <div class="container">
+                    <h2>Continuous Improvement</h2>
+                    <p>We regularly test our site with real tools and real people to ensure nothing is left behind:</p>
+                    <ul class="testing-tags" role="list">
+                        <li>NVDA</li>
+                        <li>JAWS</li>
+                        <li>VoiceOver</li>
+                        <li>TalkBack</li>
+                        <li>Keyboard-only navigation</li>
+                        <li>axe DevTools</li>
+                        <li>WAVE</li>
+                        <li>Lighthouse</li>
+                        <li>Real users with diverse abilities</li>
+                    </ul>
+                    <p class="about__note">If you encounter any accessibility barriers, please <a href="mailto:accessibility@storycast.example">let us know</a> so we can address them promptly.</p>
+                </div>
+            </section>
+
+            <section class="about__section">
+                <div class="container">
+                    <h2>Contact Us</h2>
+                    <p>We welcome your feedback, questions, and story suggestions.</p>
+                    <address>
+                        <div class="contact-card">
+                            <div class="contact-card__group">
+                                <h3>Get in Touch</h3>
+                                <a href="mailto:hello@storycast.example">hello@storycast.example</a>
+                                <a href="mailto:accessibility@storycast.example">accessibility@storycast.example</a>
+                            </div>
+                            <div class="contact-card__group">
+                                <h3>Our Address</h3>
+                                <p>
+                                    StoryCast<br>
+                                    123 Audio Lane<br>
+                                    San Francisco, CA&nbsp;94102
+                                </p>
+                            </div>
+                        </div>
+                    </address>
+                </div>
+            </section>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 StoryCast. All stories include full transcripts and captions.</p>
+            <p><a href="about.html">Accessibility Statement</a></p>
+        </div>
+    </footer>
+</body>
+</html>

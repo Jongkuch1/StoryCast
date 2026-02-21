@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Night sky filled with stars and the Milky Way galaxy">
+  <rect width="400" height="300" fill="#05001a"/>
+  <!-- Stars -->
+  <circle cx="30" cy="20" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="80" cy="45" r="1" fill="white" opacity="0.7"/>
+  <circle cx="130" cy="15" r="2" fill="white" opacity="0.85"/>
+  <circle cx="200" cy="30" r="1.5" fill="white" opacity="0.95"/>
+  <circle cx="270" cy="10" r="1" fill="white" opacity="0.8"/>
+  <circle cx="340" cy="50" r="2" fill="white" opacity="0.7"/>
+  <circle cx="380" cy="25" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="55" cy="80" r="1" fill="white" opacity="0.6"/>
+  <circle cx="160" cy="65" r="1.5" fill="white" opacity="0.75"/>
+  <circle cx="250" cy="55" r="1" fill="white" opacity="0.85"/>
+  <circle cx="310" cy="90" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="20" cy="120" r="1" fill="white" opacity="0.7"/>
+  <circle cx="90" cy="140" r="2" fill="white" opacity="0.8"/>
+  <circle cx="175" cy="110" r="1" fill="white" opacity="0.6"/>
+  <circle cx="360" cy="130" r="1.5" fill="white" opacity="0.75"/>
+  <!-- Milky Way band -->
+  <ellipse cx="200" cy="150" rx="250" ry="40" fill="#6644aa" opacity="0.18"/>
+  <!-- Horizon silhouette -->
+  <path d="M0,250 Q100,230 200,245 Q300,260 400,240 L400,300 L0,300 Z" fill="#0a0520"/>
+  <text x="200" y="220" font-family="sans-serif" font-size="16" fill="white" text-anchor="middle" opacity="0.9">Cosmic Silence</text>
+  <text x="200" y="238" font-family="sans-serif" font-size="11" fill="#aaaadd" text-anchor="middle" opacity="0.8">Placeholder — replace with real image</text>
+</svg>
