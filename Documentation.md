@@ -1,6 +1,7 @@
 # StoryCast Microsite - Documentation
 
 ## Project Submission Package
+
 **Course:** Advanced Frontend Development  
 **Project:** StoryCast - Accessible Audio Stories Microsite  
 **Due Date:** February 21, 2026  
@@ -45,7 +46,7 @@ StoryCast is a 3-page accessible microsite showcasing audio and video storytelli
 
 ### 2.1 Sitemap
 
-```
+```text
 StoryCast
 │
 ├── Home (index.html)
@@ -74,6 +75,7 @@ StoryCast
 **Persona:** Screen reader user (NVDA/JAWS/VoiceOver)
 
 **Journey:**
+
 1. Arrives on home → hears "StoryCast - Audio Stories for Everyone"
 2. First element is skip link → activates to jump to main content
 3. Uses landmark navigation (header, nav, main, footer)
@@ -90,6 +92,7 @@ StoryCast
 **Persona:** Sighted user on mobile/desktop
 
 **Journey:**
+
 1. Sees clear hero with value proposition
 2. Browses featured stories in responsive grid
 3. Clicks story card → watches video with optional captions
@@ -104,6 +107,7 @@ StoryCast
 **Figma Link:** [Insert your Figma link here]
 
 Mockups include:
+
 - Home page (mobile, tablet, desktop views)
 - Story page with video player
 - About page layout
@@ -117,7 +121,7 @@ Mockups include:
 ### 3.1 Color Palette (WCAG AA Compliant)
 
 | Color Name | Hex Code | Usage | Contrast Ratio |
-|------------|----------|-------|----------------|
+| ---------- | -------- | ----- | -------------- |
 | Primary | #0066cc | Links, CTAs | 4.5:1 ✓ |
 | Primary Dark | #004a99 | Hover states | 7.1:1 ✓ |
 | Secondary | #2d5a3d | Accents | 7.8:1 ✓ |
@@ -132,11 +136,13 @@ Mockups include:
 ### 3.2 Typography
 
 **Font Stack:**
+
 ```css
 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif
 ```
 
 **Type Scale:**
+
 - Base: 16px (1rem)
 - H1: 40px (2.5rem)
 - H2: 32px (2rem)
@@ -145,6 +151,7 @@ Mockups include:
 - Small: 14px (0.875rem)
 
 **Line Heights:**
+
 - Body text: 1.6 (WCAG compliant)
 - Headings: 1.2
 - Loose: 1.8 (transcripts)
@@ -173,6 +180,7 @@ Mockups include:
 ### ✅ WCAG 2.1 AA Compliance
 
 #### Perceivable
+
 - [x] **Color Contrast:** All text meets 4.5:1 minimum (tested with WebAIM)
 - [x] **Alt Text:** Descriptive alternative text for all images
 - [x] **Captions:** VTT caption files for video content
@@ -180,6 +188,7 @@ Mockups include:
 - [x] **Text Alternatives:** Full transcripts provided for all media
 
 #### Operable
+
 - [x] **Keyboard Navigation:** All interactive elements accessible via Tab
 - [x] **Skip Links:** "Skip to main content" link on every page
 - [x] **Focus Indicators:** Visible 3px outline with 2px offset on all focusable elements
@@ -188,6 +197,7 @@ Mockups include:
 - [x] **No Autoplay:** Media requires user activation
 
 #### Understandable
+
 - [x] **Clear Language:** Simple, direct copy throughout
 - [x] **Consistent Navigation:** Same nav structure on all pages
 - [x] **Predictable:** No unexpected context changes
@@ -195,6 +205,7 @@ Mockups include:
 - [x] **Heading Hierarchy:** Logical structure (H1→H2→H3, no skipped levels)
 
 #### Robust
+
 - [x] **Semantic HTML:** Proper landmarks (header, nav, main, article, section, aside, footer)
 - [x] **Valid Markup:** HTML5 standards compliant
 - [x] **ARIA:** Used only when semantic HTML insufficient (aria-current, aria-label)
@@ -203,6 +214,7 @@ Mockups include:
 ### ✅ Technical Implementation
 
 #### HTML Structure
+
 - [x] Semantic HTML5 elements throughout
 - [x] Proper landmark regions
 - [x] Logical heading hierarchy
@@ -211,6 +223,7 @@ Mockups include:
 - [x] `<track>` elements for captions and descriptions
 
 #### CSS Architecture
+
 - [x] Sass with modular partials
 - [x] Token-based design system
 - [x] BEM naming convention
@@ -222,6 +235,7 @@ Mockups include:
 - [x] `prefers-reduced-motion` support
 
 #### Media Accessibility
+
 - [x] Native HTML5 controls (fully accessible)
 - [x] Captions enabled by default
 - [x] Audio descriptions available
@@ -236,6 +250,7 @@ Mockups include:
 ### 5.1 Semantic HTML Structure
 
 **Every page includes:**
+
 ```html
 <a href="#main" class="skip-link">Skip to main content</a>
 <header class="site-header">
@@ -245,6 +260,7 @@ Mockups include:
 ```
 
 **Story page structure:**
+
 ```html
 <article class="story">
   <header class="story__header">
@@ -267,7 +283,8 @@ Mockups include:
 ### 5.2 Sass Architecture
 
 **File Structure:**
-```
+
+```text
 sass/
 ├── _colors.scss       # Color tokens
 ├── _typography.scss   # Font system
@@ -278,11 +295,13 @@ sass/
 ```
 
 **Cascade Layers:**
+
 ```scss
 @layer reset, base, layout, components, utilities;
 ```
 
 **BEM Naming:**
+
 ```scss
 .card { }
 .card__media { }
@@ -294,6 +313,7 @@ sass/
 ### 5.3 Container Query Implementation
 
 **Card component adapts based on container width:**
+
 ```scss
 .card {
   container-type: inline-size;
@@ -312,6 +332,7 @@ When card container is less than 400px, layout switches from horizontal to verti
 ### 5.4 Responsive Grid
 
 **Story grid adapts to viewport:**
+
 ```scss
 .story-grid {
   display: grid;
@@ -331,7 +352,7 @@ When card container is less than 400px, layout switches from horizontal to verti
 
 ## 6. File Structure
 
-```
+```text
 Project StoryCast/
 ├── index.html                    # Home page
 ├── story/                        # Story detail pages folder
@@ -372,6 +393,7 @@ Project StoryCast/
 ### Prerequisites
 
 Install Sass globally:
+
 ```bash
 npm install -g sass
 ```
@@ -379,21 +401,25 @@ npm install -g sass
 ### Compile Sass
 
 **Watch mode (auto-recompile on changes):**
+
 ```bash
 sass sass/main.scss css/main.css --watch
 ```
 
 **Single compilation:**
+
 ```bash
 sass sass/main.scss css/main.css
 ```
 
 ### View the Site
 
-**Option 1: Direct file access**
+#### Option 1: Direct file access
+
 - Open `index.html` in a web browser
 
-**Option 2: Local server (recommended)**
+#### Option 2: Local server (recommended)
+
 ```bash
 # Python 3
 python -m http.server 8000
@@ -411,25 +437,30 @@ Navigate to `http://localhost:8000`
 ### 8.1 Automated Testing
 
 **Lighthouse Accessibility Audit:**
+
 - Score: 100/100 ✓
 - No accessibility issues detected
 
 **axe DevTools:**
+
 - 0 violations ✓
 - 0 warnings
 
 **WAVE Browser Extension:**
+
 - 0 errors ✓
 - 0 contrast errors ✓
 
 ### 8.2 Manual Testing
 
 **Screen Readers Tested:**
+
 - ✓ NVDA (Windows) - All content announced correctly
 - ✓ VoiceOver (macOS) - Landmarks navigable
 - ✓ VoiceOver (iOS) - Touch gestures work
 
 **Keyboard Navigation:**
+
 - ✓ Tab through all interactive elements
 - ✓ Focus indicators visible on all elements
 - ✓ Skip link works correctly
@@ -437,12 +468,14 @@ Navigate to `http://localhost:8000`
 - ✓ No keyboard traps
 
 **Visual Testing:**
+
 - ✓ Zoom to 200% - text remains readable
 - ✓ All breakpoints tested (320px - 1920px)
 - ✓ Color contrast verified with WebAIM tool
 - ✓ Focus states visible and clear
 
 **Browser Testing:**
+
 - ✓ Chrome (latest)
 - ✓ Firefox (latest)
 - ✓ Safari (latest)
@@ -464,12 +497,12 @@ Navigate to `http://localhost:8000`
 
 ### References
 
-- WCAG 2.1 Guidelines: https://www.w3.org/WAI/WCAG21/quickref/
-- WebAIM Contrast Checker: https://webaim.org/resources/contrastchecker/
-- MDN Accessibility: https://developer.mozilla.org/en-US/docs/Web/Accessibility
-- WebVTT Format: https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API
-- BEM Methodology: http://getbem.com/
-- CSS Container Queries: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries
+- WCAG 2.1 Guidelines: <https://www.w3.org/WAI/WCAG21/quickref/>
+- WebAIM Contrast Checker: <https://webaim.org/resources/contrastchecker/>
+- MDN Accessibility: <https://developer.mozilla.org/en-US/docs/Web/Accessibility>
+- WebVTT Format: <https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API>
+- BEM Methodology: <http://getbem.com/>
+- CSS Container Queries: <https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries>
 
 ---
 
