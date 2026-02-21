@@ -21,14 +21,6 @@ StoryCast is a microsite built for an Advanced Frontend course, demonstrating be
 ![About Page](assets/screenshots/about-page.png)
 *About page with accessibility statement and features*
 
-### Story Cover Images
-
-![The Ocean's Voice](assets/images/story-ocean.jpg)
-*Cover image for The Ocean's Voice — video story page*
-
-![The Power of a Voice](assets/images/story-power-of-a-voice.jpg)
-*Cover image for The Power of a Voice — audio story page*
-
 ---
 
 ## 📁 Folder Structure
