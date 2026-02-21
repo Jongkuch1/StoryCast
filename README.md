@@ -31,7 +31,8 @@ Project StoryCast/
 ├── about.html                              # About page — mission + accessibility statement
 ├── story/
 │   ├── ocean-voice.html                    # Video story — The Ocean's Voice
-│   └── power-of-a-voice.html              # Audio story — The Power of a Voice
+│   ├── power-of-a-voice.html              # Audio story — The Power of a Voice
+│   └── urban-rhythms.html                 # Audio story — Urban Rhythms
 ├── sass/                                   # Sass source files (Dart Sass required)
 │   ├── _colors.scss                        # Color tokens (WCAG AA compliant)
 │   ├── _typography.scss                    # Typography scale and font stacks
@@ -50,13 +51,15 @@ Project StoryCast/
 │   │   └── ocean-voice-descriptions.vtt   # Audio descriptions for video (WebVTT)
 │   ├── transcripts/
 │   │   ├── ocean-voice-transcript.txt      # Downloadable plain-text transcript
-│   │   └── power-of-a-voice-transcript.txt
+│   │   ├── power-of-a-voice-transcript.txt
+│   │   └── urban-rhythms-transcript.txt    # Downloadable plain-text transcript
 │   └── images/
 │       ├── story-ocean.jpg                 # Ocean's Voice cover image
 │       └── story-power-of-a-voice.jpg      # Power of a Voice cover image
 ├── README.md
 ├── Research-Planning-Document.md           # IA, sitemap, user journeys
-└── Documentation.md                        # Full project documentation
+├── Documentation.md                        # Full project documentation
+└── Research Document (PDF).pdf             # Submitted research & planning document
 ```
 
 ---
@@ -256,13 +259,14 @@ Then open `http://localhost:3000`
 
 - ✅ Sitemap (in README.md and Research-Planning-Document.md)
 - ✅ User journey maps (visually impaired + general user)
-- 🔲 High-fidelity mockups (Figma) - **[Add your Figma link]**
+- ✅ [High-fidelity mockups (Figma)](https://www.figma.com/design/QW3h3sRWH7VkW6QPu1Gqsq/High-fidelity-mockups?node-id=0-1&p=f&t=sPvF8zAYRJbGJ8fI-0)
 
 ### Code Repository
 
 - ✅ `/index.html` - Home page with 2 story cards
 - ✅ `/story/ocean-voice.html` - Video story with `<video>` + 2 `<track>` elements
 - ✅ `/story/power-of-a-voice.html` - Audio story with `<audio>` + `<track>` element
+- ✅ `/story/urban-rhythms.html` - Audio story with full inline transcript
 - ✅ `/about.html` - About/accessibility page
 - ✅ `/sass/` - 5 partials + main.scss
 - ✅ `/css/main.css` - Compiled CSS (653 lines, Dart Sass)
@@ -278,6 +282,7 @@ Then open `http://localhost:3000`
 - ✅ README.md - Project overview and setup
 - ✅ Research-Planning-Document.md - IA and user journeys
 - ✅ Documentation.md - Full accessibility checklist
+- ✅ `Research Document (PDF).pdf` - Submitted research, IA, mockups, and user journeys
 
 ---
 

@@ -3,7 +3,7 @@
 @layer components {
   .skip-link {
     position: absolute;
-    top: -100%;
+    top: -9999px;
     left: 0;
     padding: 1rem 1.5rem;
     background: #0066cc;
@@ -129,7 +129,7 @@
     outline: 3px solid #ff6b35;
     outline-offset: 2px;
   }
-  @container card (max-width: 25rem) {
+  @container card (max-width: 30rem) {
     .card {
       flex-direction: column;
     }
@@ -254,6 +254,13 @@
     vertical-align: -0.5em;
     margin-right: 0.5rem;
     font-style: normal;
+  }
+  .mission-quote__attribution {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    font-style: normal;
+    color: #4a4a4a;
   }
   .commitment-list {
     list-style: none;
@@ -445,7 +452,6 @@
     outline-offset: 2px;
   }
 }
-@layer reset, base, layout, components, utilities;
 @layer reset {
   *, *::before, *::after {
     box-sizing: border-box;
@@ -474,6 +480,12 @@
     font-size: 1rem;
     color: #1a1a1a;
     background: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  main {
+    flex: 1;
   }
   h1, h2, h3, h4 {
     font-weight: 700;
@@ -529,12 +541,12 @@
   .container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 0 clamp(1rem, 4vw, 2rem);
   }
   .hero {
     background: linear-gradient(135deg, #0066cc 0%, #004a99 100%);
     color: #ffffff;
-    padding: 6rem 0;
+    padding: clamp(3rem, 8vw, 6rem) 0;
     text-align: center;
   }
   .hero h1 {

@@ -5,7 +5,7 @@
 **Course:** Advanced Frontend Development  
 **Project:** StoryCast - Accessible Audio Stories Microsite  
 **Due Date:** February 21, 2026  
-**Student:** [Jongkuch Anyar
+**Student:** Jongkuch Anyar
 
 ---
 
@@ -487,13 +487,11 @@ Navigate to `http://localhost:8000`
 
 ### Project Links
 
-**GitHub Repository:** [gith ]
+**GitHub Repository:** [Jongkuch1/StoryCast](https://github.com/Jongkuch1/StoryCast)
 
-**Live Site:** [Insert your deployed URL if applicable]
+**Live Site:** [Deploy via GitHub Pages to generate this URL]
 
-**Figma Mockups:** [Insert your Figma link]
-
-**FigJam User Journey:** [Insert your FigJam link]
+**Figma Mockups:** [High-fidelity mockups](https://www.figma.com/design/QW3h3sRWH7VkW6QPu1Gqsq/High-fidelity-mockups?node-id=0-1&p=f&t=sPvF8zAYRJbGJ8fI-0)
 
 ### References
 
@@ -523,4 +521,4 @@ The microsite provides an inclusive experience for all users, with multiple ways
 
 **Document Version:** 1.0  
 **Last Updated:** February 2026  
-**Student:** [Jongkuch Anyar]  **Course:** Advanced Frontend Development
+**Student:** Jongkuch Anyar **Course:** Advanced Frontend Development

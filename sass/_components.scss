@@ -3,18 +3,12 @@
 @use 'spacing' as *;
 @use 'layout' as *;
 
-// Establish layer order before any layer block is declared.
-// This ensures the compiled CSS output begins with the ordering
-// statement, giving correct cascade priority:
-// reset (lowest) → base → layout → components → utilities (highest)
-@layer reset, base, layout, components, utilities;
-
 @layer components {
 
 // Skip Link
 .skip-link {
     position: absolute;
-    top: -100%;
+    top: -9999px;
     left: 0;
     padding: $space-sm $space-md;
     background: $color-primary;
@@ -170,8 +164,8 @@
     }
 }
 
-// Container Query: Switch from horizontal to vertical when card container is narrow (<400px)
-@container card (max-width: #{$container-breakpoint}) {
+// Container Query: Switch from horizontal to vertical when card container is narrow (<480px)
+@container card (max-width: 30rem) {
     .card {
         flex-direction: column;
     }
@@ -321,6 +315,14 @@
         vertical-align: -0.5em;
         margin-right: $space-xs;
         font-style: normal;
+    }
+
+    &__attribution {
+        display: block;
+        margin-top: $space-sm;
+        font-size: $font-size-sm;
+        font-style: normal;
+        color: $color-text-secondary;
     }
 }
 
