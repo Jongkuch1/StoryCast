@@ -33,7 +33,7 @@ StoryCast is a microsite built for an Advanced Frontend course, demonstrating be
 
 ## 📁 Folder Structure
 
-```
+```text
 Project StoryCast/
 ├── index.html                              # Home page — 2 featured story cards
 ├── about.html                              # About page — mission + accessibility statement
@@ -73,7 +73,7 @@ Project StoryCast/
 
 ### Sitemap
 
-```
+```text
 StoryCast
 │
 ├── index.html (Home)
@@ -108,7 +108,7 @@ StoryCast
 ### Content Hierarchy
 
 | Page | H1 | H2 Sections | H3 Elements |
-|------|----|-------------|-------------|
+| ------ | ---- | ----------- | ----------- |
 | index.html | Welcome to StoryCast | Featured Stories | 2 × story card titles |
 | ocean-voice.html | The Ocean's Voice | Full Transcript, Related Stories | 1 × related card title |
 | power-of-a-voice.html | The Power of a Voice | Full Transcript, Related Stories | 2 × related card titles |
@@ -162,6 +162,7 @@ StoryCast
 ⚠️ This project uses Sass `@use` / `@forward` (Module System), which requires **Dart Sass**.
 
 **Install Dart Sass** via npm:
+
 ```bash
 npm install -g sass
 ```
@@ -169,11 +170,13 @@ npm install -g sass
 ### Compile Sass
 
 Watch mode (recompiles automatically on save):
+
 ```bash
 sass sass/main.scss css/main.css --watch
 ```
 
 Single compilation:
+
 ```bash
 sass sass/main.scss css/main.css
 ```
@@ -183,9 +186,11 @@ sass sass/main.scss css/main.css
 **Option 1:** Open `index.html` directly in a browser
 
 **Option 2:** Start a local HTTP server (recommended — required for VTT caption files to load correctly):
+
 ```bash
 python3 -m http.server 3000
 ```
+
 Then open `http://localhost:3000`
 
 ---
@@ -198,7 +203,7 @@ Then open `http://localhost:3000`
 ### Color Palette (WCAG AA Compliant)
 
 | Token | Value | Usage | Contrast |
-|-------|-------|-------|----------|
+| ------- | ------- | ------- | ---------- |
 | `$color-primary` | `#0066cc` | Links, CTAs | 4.5:1 ✓ |
 | `$color-primary-dark` | `#004a99` | Hover states | 7.1:1 ✓ |
 | `$color-secondary` | `#2d5a3d` | Accents | 7.8:1 ✓ |
@@ -226,22 +231,26 @@ Then open `http://localhost:3000`
 ## 🧪 Testing
 
 ### Screen Readers
+
 - NVDA (Windows)
 - JAWS (Windows)
 - VoiceOver (macOS / iOS)
 
 ### Keyboard Navigation
+
 - Tab through all interactive elements
 - Verify visible focus indicators
 - Test skip link functionality
 - Confirm media controls are keyboard-operable
 
 ### Automated Tools
+
 - [axe DevTools](https://www.deque.com/axe/devtools/)
 - [WAVE Browser Extension](https://wave.webaim.org/)
 - Lighthouse Accessibility Audit
 
 ### Manual Checks
+
 - WebAIM Contrast Checker for all color pairs
 - Zoom to 200% — text remains readable
 - Test across viewport widths (320px → 1440px)
@@ -252,11 +261,13 @@ Then open `http://localhost:3000`
 ## 📦 Deliverables
 
 ### Research & Planning
+
 - ✅ Sitemap (in README.md and Research-Planning-Document.md)
 - ✅ User journey maps (visually impaired + general user)
 - 🔲 High-fidelity mockups (Figma) - **[Add your Figma link]**
 
 ### Code Repository
+
 - ✅ `/index.html` - Home page with 2 story cards
 - ✅ `/story/ocean-voice.html` - Video story with `<video>` + 2 `<track>` elements
 - ✅ `/story/power-of-a-voice.html` - Audio story with `<audio>` + `<track>` element
@@ -271,6 +282,7 @@ Then open `http://localhost:3000`
 - ✅ `/assets/images/` - Cover images for both stories
 
 ### Documentation
+
 - ✅ README.md - Project overview and setup
 - ✅ Research-Planning-Document.md - IA and user journeys
 - ✅ Documentation.md - Full accessibility checklist
