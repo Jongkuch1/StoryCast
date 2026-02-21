@@ -2,7 +2,7 @@
 
 An accessible 3-page microsite showcasing audio and video stories with full WCAG 2.1 AA compliance.
 
-## 🎯 Project Overview
+## Project Overview
 
 StoryCast is a microsite built for an Advanced Frontend course, demonstrating best practices in web accessibility, semantic HTML5, and modern CSS architecture. Every story includes transcripts, captions, and is fully navigable by keyboard and screen readers.
 
@@ -23,7 +23,7 @@ StoryCast is a microsite built for an Advanced Frontend course, demonstrating be
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```text
 Project StoryCast/
@@ -64,7 +64,7 @@ Project StoryCast/
 
 ---
 
-## 🗺️ Information Architecture
+## Information Architecture
 
 ### Sitemap
 
@@ -111,7 +111,7 @@ StoryCast
 
 ---
 
-## ♿ Accessibility Checklist
+## Accessibility Checklist
 
 ### WCAG 2.1 AA Compliance
 
@@ -150,11 +150,11 @@ StoryCast
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 ### Prerequisites
 
-⚠️ This project uses Sass `@use` / `@forward` (Module System), which requires **Dart Sass**.
+This project uses Sass `@use` / `@forward` (Module System), which requires **Dart Sass**.
 
 **Install Dart Sass** via npm:
 
@@ -190,7 +190,7 @@ Then open `http://localhost:3000`
 
 ---
 
-## 🎨 Design System
+## Design System
 
 ![Color Palette](assets/screenshots/color-palette.png)
 *WCAG AA compliant color system*
@@ -223,7 +223,7 @@ Then open `http://localhost:3000`
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### Screen Readers
 
@@ -253,40 +253,40 @@ Then open `http://localhost:3000`
 
 ---
 
-## 📦 Deliverables
+## Deliverables
 
 ### Research & Planning
 
-- ✅ Sitemap (in README.md and Research-Planning-Document.md)
-- ✅ User journey maps (visually impaired + general user)
-- ✅ [High-fidelity mockups (Figma)](https://www.figma.com/design/QW3h3sRWH7VkW6QPu1Gqsq/High-fidelity-mockups?node-id=0-1&p=f&t=sPvF8zAYRJbGJ8fI-0)
+- Sitemap (in README.md and Research-Planning-Document.md)
+- User journey maps (visually impaired + general user)
+- [High-fidelity mockups (Figma)](https://www.figma.com/design/QW3h3sRWH7VkW6QPu1Gqsq/High-fidelity-mockups?node-id=0-1&p=f&t=sPvF8zAYRJbGJ8fI-0)
 
 ### Code Repository
 
-- ✅ `/index.html` - Home page with 2 story cards
-- ✅ `/story/ocean-voice.html` - Video story with `<video>` + 2 `<track>` elements
-- ✅ `/story/power-of-a-voice.html` - Audio story with `<audio>` + `<track>` element
-- ✅ `/story/urban-rhythms.html` - Audio story with full inline transcript
-- ✅ `/about.html` - About/accessibility page
-- ✅ `/sass/` - 5 partials + main.scss
-- ✅ `/css/main.css` - Compiled CSS (653 lines, Dart Sass)
-- ✅ `/assets/audio/power-of-a-voice.mp3` - Original 1:15 recording
-- ✅ `/assets/audio/power-of-a-voice-captions.vtt` - Audio captions (WebVTT)
-- ✅ `/assets/video/ocean-voice-captions.vtt` - Video captions (WebVTT)
-- ✅ `/assets/video/ocean-voice-descriptions.vtt` - Audio descriptions (WebVTT)
-- ✅ `/assets/transcripts/` - Plain-text transcripts for both stories
-- ✅ `/assets/images/` - Cover images for both stories
+- `/index.html` - Home page with 2 story cards
+- `/story/ocean-voice.html` - Video story with `<video>` + 2 `<track>` elements
+- `/story/power-of-a-voice.html` - Audio story with `<audio>` + `<track>` element
+- `/story/urban-rhythms.html` - Audio story with full inline transcript
+- `/about.html` - About/accessibility page
+- `/sass/` - 5 partials + main.scss
+- `/css/main.css` - Compiled CSS (653 lines, Dart Sass)
+- `/assets/audio/power-of-a-voice.mp3` - Original 1:15 recording
+- `/assets/audio/power-of-a-voice-captions.vtt` - Audio captions (WebVTT)
+- `/assets/video/ocean-voice-captions.vtt` - Video captions (WebVTT)
+- `/assets/video/ocean-voice-descriptions.vtt` - Audio descriptions (WebVTT)
+- `/assets/transcripts/` - Plain-text transcripts for both stories
+- `/assets/images/` - Cover images for both stories
 
 ### Documentation
 
-- ✅ README.md - Project overview and setup
-- ✅ Research-Planning-Document.md - IA and user journeys
-- ✅ Documentation.md - Full accessibility checklist
-- ✅ `Research Document (PDF).pdf` - Submitted research, IA, mockups, and user journeys
+- README.md - Project overview and setup
+- Research-Planning-Document.md - IA and user journeys
+- Documentation.md - Full accessibility checklist
+- `Research Document (PDF).pdf` - Submitted research, IA, mockups, and user journeys
 
 ---
 
-## 🔗 Resources
+## Resources
 
 - [WCAG 2.1 Guidelines](https://www.w3.org/WAI/WCAG21/quickref/)
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
@@ -298,6 +298,6 @@ Then open `http://localhost:3000`
 
 ---
 
-## 📄 License
+## License
 
 Educational project — Advanced Frontend course, February 2026.

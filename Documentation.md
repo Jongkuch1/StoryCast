@@ -177,7 +177,7 @@ Mockups include:
 
 ## 4. Accessibility Checklist
 
-### ✅ WCAG 2.1 AA Compliance
+### WCAG 2.1 AA Compliance
 
 #### Perceivable
 
@@ -211,7 +211,7 @@ Mockups include:
 - [x] **ARIA:** Used only when semantic HTML insufficient (aria-current, aria-label)
 - [x] **Assistive Tech Compatible:** Tested with screen readers
 
-### ✅ Technical Implementation
+### Technical Implementation
 
 #### HTML Structure
 
@@ -508,12 +508,12 @@ Navigate to `http://localhost:8000`
 
 StoryCast successfully demonstrates:
 
-✅ **Semantic HTML5** - Proper use of landmarks and structure  
-✅ **Sass Architecture** - Modular, maintainable CSS with tokens  
-✅ **Responsive Design** - Mobile-first with Grid and Flexbox  
-✅ **Container Queries** - Adaptive card component  
-✅ **WCAG 2.1 AA** - Full accessibility compliance  
-✅ **No Frameworks** - Pure HTML, Sass, and vanilla JS  
+**Semantic HTML5** - Proper use of landmarks and structure  
+**Sass Architecture** - Modular, maintainable CSS with tokens  
+**Responsive Design** - Mobile-first with Grid and Flexbox  
+**Container Queries** - Adaptive card component  
+**WCAG 2.1 AA** - Full accessibility compliance  
+**No Frameworks** - Pure HTML, Sass, and vanilla JS  
 
 The microsite provides an inclusive experience for all users, with multiple ways to consume content (video, audio, transcript) and full keyboard and screen reader support.
 
