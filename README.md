@@ -58,8 +58,7 @@ Project StoryCast/
 │       └── story-power-of-a-voice.jpg      # Power of a Voice cover image
 ├── README.md
 ├── Research-Planning-Document.md           # IA, sitemap, user journeys
-├── Documentation.md                        # Full project documentation
-└── Research Document (PDF).pdf             # Submitted research & planning document
+└── Documentation.md                        # Full project documentation
 ```
 
 ---
@@ -282,7 +281,6 @@ Then open `http://localhost:3000`
 - README.md - Project overview and setup
 - Research-Planning-Document.md - IA and user journeys
 - Documentation.md - Full accessibility checklist
-- `Research Document (PDF).pdf` - Submitted research, IA, mockups, and user journeys
 
 ---
 
